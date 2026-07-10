@@ -14,6 +14,7 @@ and adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### New Features
 
+- CodeGraph now indexes **F#** (`.fs`, `.fsx`) — modules and namespaces, functions and values, records, discriminated unions, classes and interfaces with their members, `open` imports, and call edges that follow F#'s pipe (`|>`) and composition (`>>`, `>=>`) operators as well as function arguments passed to combinators like `List.map`.
 - Svelte components are now read by the native engine, with the same results as before.
 - Vue single-file components are now read by the native engine, with the same results as before.
 - Astro components are now read by the native engine, with the same results as before.
